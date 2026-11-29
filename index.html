@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Pribadi - Jouvan Regan</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header (Menggunakan Inline CSS) -->
+  <header style="background-color: #2563eb; color: white; text-align: center; padding: 30px 20px;">
+    <h1 style="margin: 0;">Portofolio Saya</h1>
+    <p style="margin-bottom: 5px;">Pelajar SMA | Web & Data Enthusiast</p>
+    <button class="theme-btn" onclick="toggleTheme()">🌙 Ganti Tema (Dark/Light)</button>
+  </header>
+
+  <!-- Bagian Profil -->
+  <section class="container-box" style="text-align: center;">
+    <img
+      src="https://api.dicebear.com/9.x/avataaars/svg?seed=JouvanRegan"
+      alt="Foto Profil"
+      style="width: 140px; height: 140px; border-radius: 50%; border: 4px solid #2563eb; background: #e2e8f0;"
+    >
+    <h2 style="color: #2563eb; margin-bottom: 8px;">Jouvan Regan</h2>
+    <p style="line-height: 1.8;">
+      Halo! Saya Jouvan, siswa kelas XII SMA yang tertarik pada pengembangan web, pengolahan data, dan analisis akademik. Portofolio ini merangkum proyek dari 3 mata pelajaran utama yang telah saya kerjakan.
+    </p>
+  </section>
+
+  <!-- Bagian Kemampuan Akademik -->
+  <section class="container-box">
+    <h2 style="color: #2563eb; text-align: center; margin-top: 0;">Kemampuan Akademik</h2>
+    <p style="text-align: center; color: var(--text-muted); line-height: 1.6;">
+      Kompetensi utama yang saya kembangkan selama menempuh pendidikan di SMA.
+    </p>
+
+    <div class="card-item" style="background-color: #fff7ed; border-left: 5px solid #ea580c;">
+      <h3 style="margin-top: 0; color: #c2410c;">💻 Informatika</h3>
+      <p>Memahami algoritma, struktur data dasar, serta pengembangan halaman web menggunakan HTML, CSS, dan JavaScript.</p>
+      <div style="background-color: #ffedd5; height: 10px; border-radius: 10px;">
+        <div style="background-color: #ea580c; width: 90%; height: 10px; border-radius: 10px;"></div>
+      </div>
+      <p style="font-size: 13px; color: #475569; margin-bottom: 0;">Penguasaan: 95%</p>
+    </div>
+
+    <div class="card-item" style="background-color: #eff6ff; border-left: 5px solid #2563eb;">
+      <h3 style="margin-top: 0; color: #1d4ed8;">📐 Matematika</h3>
+      <p>Mampu menganalisis data statistika, pemodelan grafik, serta menyelesaikan perhitungan aljabar dan fungsi.</p>
+      <div style="background-color: #dbeafe; height: 10px; border-radius: 10px;">
+        <div style="background-color: #2563eb; width: 85%; height: 10px; border-radius: 10px;"></div>
+      </div>
+      <p style="font-size: 13px; color: #475569; margin-bottom: 0;">Penguasaan: 85%</p>
+    </div>
+
+    <div class="card-item" style="background-color: #f5f3ff; border-left: 5px solid #7c3aed;">
+      <h3 style="margin-top: 0; color: #6d28d9;">🌎 Bahasa Inggris</h3>
+      <p>Mampu menyusun penulisan akademik, presentasi publik, serta komunikasi aktif dalam proyek berbahasa Inggris.</p>
+      <div style="background-color: #ede9fe; height: 10px; border-radius: 10px;">
+        <div style="background-color: #7c3aed; width: 82%; height: 10px; border-radius: 10px;"></div>
+      </div>
+      <p style="font-size: 13px; color: #475569; margin-bottom: 0;">Penguasaan: 95%</p>
+    </div>
+  </section>
+
+  <!-- Bagian 3 Mapel Proyek -->
+  <section class="container-box">
+    <h2 style="color: #2563eb; text-align: center; margin-top: 0;">Proyek 3 Mata Pelajaran</h2>
+    <p style="color: var(--text-muted); text-align: center; line-height: 1.6;">
+      Pilih salah satu mata pelajaran di bawah ini untuk melihat 3 proyek yang telah saya selesaikan.
+    </p>
+
+    <!-- Mapel 1: Informatika -->
+    <div class="card-item" style="background-color: #eff6ff; border-left: 5px solid #2563eb;">
+      <p style="color: #2563eb; font-size: 13px; font-weight: bold; margin-top: 0;">MATA PELAJARAN 1 • INFORMATIKA</p>
+      <h3 style="margin: 6px 0;">Pengembangan Web & Logika Digital</h3>
+      <p style="line-height: 1.7;">Kumpulan proyek pembuatan website portofolio, perancangan algoritma pemrograman, dan pengolahan lembar kerja digital.</p>
+      <p style="font-size: 13px; color: #475569;">Total Karya: 3 Proyek Terverifikasi</p>
+      <a href="informatika.html" class="btn-action" style="background-color: #2563eb;">Lihat 3 Proyek Informatika →</a>
+    </div>
+
+    <!-- Mapel 2: Matematika -->
+    <div class="card-item" style="background-color: #f0fdfa; border-left: 5px solid #0d9488;">
+      <p style="color: #0d9488; font-size: 13px; font-weight: bold; margin-top: 0;">MATA PELAJARAN 2 • MATEMATIKA</p>
+      <h3 style="margin: 6px 0;">Statistika Terapan & Pemodelan Data</h3>
+      <p style="line-height: 1.7;">Kajian analisis data kuantitatif, korelasi variabel cuaca terhadap harga pangan, serta visualisasi grafik statistika.</p>
+      <p style="font-size: 13px; color: #475569;">Total Karya: 3 Proyek Terverifikasi</p>
+      <a href="matematika.html" class="btn-action" style="background-color: #0d9488;">Lihat 3 Proyek Matematika →</a>
+    </div>
+
+    <!-- Mapel 3: Bahasa Inggris -->
+    <div class="card-item" style="background-color: #fff7ed; border-left: 5px solid #ea580c;">
+      <p style="color: #c2410c; font-size: 13px; font-weight: bold; margin-top: 0;">MATA PELAJARAN 3 • BAHASA INGGRIS</p>
+      <h3 style="margin: 6px 0;">Komunikasi Kreatif & Presentasi Global</h3>
+      <p style="line-height: 1.7;">Proyek produksi video dokumenter perjalanan, pameran edukasi interaktif, dan penulisan esai terstruktur.</p>
+      <p style="font-size: 13px; color: #475569;">Total Karya: 3 Proyek Terverifikasi</p>
+      <a href="inggris.html" class="btn-action" style="background-color: #ea580c;">Lihat 3 Proyek Bahasa Inggris →</a>
+    </div>
+  </section>
+
+  <!-- Bagian Kontak -->
+  <section style="background-color: #0f172a; color: white; padding: 35px 22px; margin: 20px auto; max-width: 660px; border-radius: 18px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.15);">
+    <h2 style="font-size: 26px; margin-top: 0; margin-bottom: 10px;">Hubungi Saya</h2>
+    <p style="color: #cbd5e1; line-height: 1.7; margin-bottom: 24px;">
+      Terima kasih sudah mengunjungi portofolio saya. Mari terhubung untuk diskusi proyek!
+    </p>
+
+    <a href="https://wa.me/6281011712009" target="_blank" class="contact-btn" style="background-color: #16a34a;">
+      💬 WhatsApp
+      <span style="display: block; font-size: 12px; font-weight: normal; margin-top: 4px;">+62 881011712009</span>
+    </a>
+
+    <a href="https://www.instagram.com/" target="_blank" class="contact-btn" style="background-color: #c026d3;">
+      📸 Instagram
+      <span style="display: block; font-size: 12px; font-weight: normal; margin-top: 4px;">@jouvanrgn</span>
+    </a>
+
+    <a href="mailto:jouvaniskandar3738.com" class="contact-btn" style="background-color: #2563eb;">
+      ✉️ Email
+      <span style="display: block; font-size: 12px; font-weight: normal; margin-top: 4px;">jouvaniskandar3738@gmail.com</span>
+    </a>
+  </section>
+
+  <footer style="background-color: #1e293b; color: white; text-align: center; padding: 18px; margin-top: 30px;">
+    <p style="margin: 0;">&copy; 2026 Jouvan Regan. Dibuat dengan HTML, Inline & External CSS.</p>
+  </footer>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark-mode');
+    }
+    function toggleTheme() {
+      document.body.classList.toggle('dark-mode');
+      localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+    }
+  </script>
+</body>
+</html>

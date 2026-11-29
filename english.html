@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek Bahasa Inggris - Raka Pratama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header style="background-color: #ea580c; color: white; text-align: center; padding: 30px 20px;">
+    <p style="font-size: 12px; letter-spacing: 1px; margin: 0;">PORTOFOLIO MATA PELAJARAN</p>
+    <h1 style="margin: 6px 0;">Proyek dan Karya Bahasa Inggris</h1>
+    <p style="margin: 0;">3 karya utama di bidang komunikasi publik dan penulisan</p>
+  </header>
+
+  <div class="container-box">
+    <a href="index.html" class="btn-back">← Kembali ke Beranda</a>
+
+    <!-- Proyek 3.1 -->
+    <div class="card-item" style="background-color: #fff7ed; border-left: 5px solid #ea580c;">
+      <span class="badge-tag">Speaking</span><span class="badge-tag">Video Production</span><span class="badge-tag">Scriptwriting</span>
+      <h3 style="margin: 6px 0;">1. City Commute Travel Vlog Project</h3>
+      <p style="line-height: 1.6;">Memproduksi video dokumenter perjalanan transportasi publik lengkap dengan narasi berbahasa Inggris dan takarir.</p>
+      <button class="btn-action" style="background-color: #ea580c;"
+        onclick="openModal('City Commute Travel Vlog Project', 'Menulis naskah narasi deskriptif, merekam perjalanan rute kereta komuter hingga pusat kota, dan menyunting video berdurasi 5 menit.', 'Hasil: Video dokumenter bilingual dengan pelafalan dan alur cerita terstruktur.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 3.2 -->
+    <div class="card-item" style="background-color: #fff7ed; border-left: 5px solid #ea580c;">
+      <span class="badge-tag">Public Speaking</span><span class="badge-tag">Exhibition</span><span class="badge-tag">Teamwork</span>
+      <h3 style="margin: 6px 0;">2. English Speak Smart Education Expo</h3>
+      <p style="line-height: 1.6;">Berpartisipasi aktif sebagai evaluator dan presenter dalam pameran literasi serta diskusi berbahasa Inggris.</p>
+      <button class="btn-action" style="background-color: #ea580c;"
+        onclick="openModal('English Speak Smart Education Expo', 'Melakukan tanya jawab interaktif menggunakan bahasa Inggris dengan stan peserta expo serta memberikan penilaian objektif berbasis rubrik.', 'Hasil: Sertifikat partisipasi aktif & peningkatan kelancaran komunikasi lisan.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 3.3 -->
+    <div class="card-item" style="background-color: #fff7ed; border-left: 5px solid #ea580c;">
+      <span class="badge-tag">Academic Writing</span><span class="badge-tag">Grammar</span><span class="badge-tag">Essay</span>
+      <h3 style="margin: 6px 0;">3. Analytical Exposition Essay & Future Plan</h3>
+      <p style="line-height: 1.6;">Menulis esai argumentatif terstruktur mengenai peran literasi finansial bagi generasi muda.</p>
+      <button class="btn-action" style="background-color: #ea580c;"
+        onclick="openModal('Analytical Exposition Essay', 'Menyusun struktur thesis, arguments, dan reiteration dengan tata bahasa tingkat menengah (CEFR B1) serta kosakata akademik.', 'Hasil: Naskah esai 450 kata yang lolos evaluasi tata bahasa dan koherensi.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal Pop-up -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle" style="color: #ea580c; margin-top: 0;"></h3>
+      <p id="modalDesc" style="line-height: 1.6;"></p>
+      <div style="background: #fff7ed; color: #9a3412; padding: 12px; border-radius: 8px; font-weight: bold; font-size: 14px;" id="modalResult"></div>
+    </div>
+  </div>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-mode');
+    function openModal(title, desc, result) {
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalDesc').innerText = desc;
+      document.getElementById('modalResult').innerText = result;
+      document.getElementById('projectModal').style.display = 'block';
+    }
+    function closeModal() {
+      document.getElementById('projectModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

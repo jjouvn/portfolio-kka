@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek Matematika - Raka Pratama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header style="background-color: #0d9488; color: white; text-align: center; padding: 30px 20px;">
+    <p style="font-size: 12px; letter-spacing: 1px; margin: 0;">PORTOFOLIO MATA PELAJARAN</p>
+    <h1 style="margin: 6px 0;">Proyek dan Karya Matematika</h1>
+    <p style="margin: 0;">3 karya utama di bidang statistika terapan dan pemodelan</p>
+  </header>
+
+  <div class="container-box">
+    <a href="index.html" class="btn-back">← Kembali ke Beranda</a>
+
+    <!-- Proyek 2.1 -->
+    <div class="card-item" style="background-color: #f0fdfa; border-left: 5px solid #0d9488;">
+      <span class="badge-tag">Statistika</span><span class="badge-tag">Regresi</span><span class="badge-tag">Studi Kasus</span>
+      <h3 style="margin: 6px 0;">1. Analisis Dampak Curah Hujan terhadap Harga Beras</h3>
+      <p style="line-height: 1.6;">Mengkaji korelasi data curah hujan ekstrem terhadap fluktuasi harga komoditas beras di pasar lokal.</p>
+      <button class="btn-action" style="background-color: #0d9488;"
+        onclick="openModal('Analisis Dampak Curah Hujan & Harga Beras', 'Mengumpulkan data deret waktu (time-series) curah hujan bulanan dan membandingkannya dengan grafik kenaikan harga beras menggunakan analisis tren.', 'Hasil: Presentasi kelompok & laporan analisis korelasi berbasis data riil.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 2.2 -->
+    <div class="card-item" style="background-color: #f0fdfa; border-left: 5px solid #0d9488;">
+      <span class="badge-tag">Survei</span><span class="badge-tag">Mean & Median</span><span class="badge-tag">Diagram</span>
+      <h3 style="margin: 6px 0;">2. Survei Distribusi Waktu Belajar & Tidur Siswa</h3>
+      <p style="line-height: 1.6;">Mengolah sampel 35 responden kelas XII untuk menghitung ukuran pemusatan dan penyebaran data.</p>
+      <button class="btn-action" style="background-color: #0d9488;"
+        onclick="openModal('Survei Distribusi Waktu Belajar & Tidur', 'Menyusun tabel distribusi frekuensi berkelompok, menghitung nilai rata-rata (mean), modus, serta menyajikan hasilnya dalam histogram.', 'Hasil: Infografis statistika lengkap dengan kesimpulan pola belajar efektif.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 2.3 -->
+    <div class="card-item" style="background-color: #f0fdfa; border-left: 5px solid #0d9488;">
+      <span class="badge-tag">Trigonometri</span><span class="badge-tag">Pengukuran</span><span class="badge-tag">Praktik</span>
+      <h3 style="margin: 6px 0;">3. Pengukuran Tinggi Bangunan dengan Klinometer</h3>
+      <p style="line-height: 1.6;">Menerapkan perbandingan trigonometri (tangen) untuk mengestimasi tinggi gedung sekolah tanpa mengukur langsung.</p>
+      <button class="btn-action" style="background-color: #0d9488;"
+        onclick="openModal('Pengukuran Tinggi dengan Klinometer Sederhana', 'Mengukur sudut elevasi dari dua titik jarak yang berbeda menggunakan klinometer manual, lalu menghitung tinggi objek dengan rumus trigonometri.', 'Hasil: Laporan praktikum lapangan dengan tingkat akurasi estimasi >95%.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal Pop-up -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle" style="color: #0d9488; margin-top: 0;"></h3>
+      <p id="modalDesc" style="line-height: 1.6;"></p>
+      <div style="background: #f0fdfa; color: #115e59; padding: 12px; border-radius: 8px; font-weight: bold; font-size: 14px;" id="modalResult"></div>
+    </div>
+  </div>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-mode');
+    function openModal(title, desc, result) {
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalDesc').innerText = desc;
+      document.getElementById('modalResult').innerText = result;
+      document.getElementById('projectModal').style.display = 'block';
+    }
+    function closeModal() {
+      document.getElementById('projectModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

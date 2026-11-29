@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek Informatika - Raka Pratama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header style="background-color: #2563eb; color: white; text-align: center; padding: 30px 20px;">
+    <p style="font-size: 12px; letter-spacing: 1px; margin: 0;">PORTOFOLIO MATA PELAJARAN</p>
+    <h1 style="margin: 6px 0;">Proyek dan Karya Informatika</h1>
+    <p style="margin: 0;">3 karya utama di bidang pemrograman web dan komputasi</p>
+  </header>
+
+  <div class="container-box">
+    <a href="index.html" class="btn-back">← Kembali ke Beranda</a>
+
+    <!-- Proyek 1.1 -->
+    <div class="card-item" style="background-color: #eff6ff; border-left: 5px solid #2563eb;">
+      <span class="badge-tag">HTML5</span><span class="badge-tag">CSS3</span><span class="badge-tag">GitHub Pages</span>
+      <h3 style="margin: 6px 0;">1. Website Portofolio Pribadi Multi-Halaman</h3>
+      <p style="line-height: 1.6;">Membangun situs web responsif menggunakan kombinasi Inline CSS dan External CSS serta melakukan deployment daring.</p>
+      <button class="btn-action" style="background-color: #2563eb;"
+        onclick="openModal('Website Portofolio Multi-Halaman', 'Merancang struktur 4 halaman HTML saling terhubung, menerapkan variabel CSS untuk fitur Dark Mode, serta hosting gratis melalui GitHub Pages dengan akses QR Code.', 'Hasil: Website aktif 100% responsif di perangkat mobile & desktop.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 1.2 -->
+    <div class="card-item" style="background-color: #eff6ff; border-left: 5px solid #2563eb;">
+      <span class="badge-tag">Algoritma</span><span class="badge-tag">Flowchart</span><span class="badge-tag">Logika</span>
+      <h3 style="margin: 6px 0;">2. Perancangan Flowchart & Pseudocode Aplikasi Kasir</h3>
+      <p style="line-height: 1.6;">Menyusun alur logika percabangan dan perulangan untuk menghitung total belanja serta diskon otomatis.</p>
+      <button class="btn-action" style="background-color: #2563eb;"
+        onclick="openModal('Flowchart & Pseudocode Kasir', 'Membuat diagram alir lengkap mulai dari input harga barang, pengecekan syarat diskon minimal transaksi, hingga output struk pembayaran.', 'Hasil: Dokumen algoritma bebas bug logika dengan 4 skenario uji coba.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+
+    <!-- Proyek 1.3 -->
+    <div class="card-item" style="background-color: #eff6ff; border-left: 5px solid #2563eb;">
+      <span class="badge-tag">Spreadsheet</span><span class="badge-tag">Analisis Data</span><span class="badge-tag">Visualisasi</span>
+      <h3 style="margin: 6px 0;">3. Sistem Rekapitulasi & Grafik Nilai Otomatis</h3>
+      <p style="line-height: 1.6;">Mengolah database nilai siswa menggunakan fungsi logika IF, VLOOKUP, dan grafik perbandingan tren.</p>
+      <button class="btn-action" style="background-color: #2563eb;"
+        onclick="openModal('Sistem Rekapitulasi Nilai Otomatis', 'Mengotomatiskan perhitungan rata-rata semester, predikat kelulusan, dan grafik perkembangan nilai tiap mata pelajaran secara real-time.', 'Hasil: Dashboard spreadsheet interaktif dengan akurasi rumus 100%.')">
+        Lihat Hasil Proyek ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal Pop-up -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle" style="color: #2563eb; margin-top: 0;"></h3>
+      <p id="modalDesc" style="line-height: 1.6;"></p>
+      <div style="background: #eff6ff; color: #1e3a8a; padding: 12px; border-radius: 8px; font-weight: bold; font-size: 14px;" id="modalResult"></div>
+    </div>
+  </div>
+
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-mode');
+    function openModal(title, desc, result) {
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalDesc').innerText = desc;
+      document.getElementById('modalResult').innerText = result;
+      document.getElementById('projectModal').style.display = 'block';
+    }
+    function closeModal() {
+      document.getElementById('projectModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
